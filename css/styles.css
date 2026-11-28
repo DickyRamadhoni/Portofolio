@@ -134,6 +134,10 @@ main {
 }
 
 .blog-header {
+    background-color: #333;
+    color: #ffffff;
+    padding: 2rem 1.5rem;
+    border-radius: 8px;
     margin-bottom: 2.5rem;
     text-align: left;
 }
@@ -142,7 +146,8 @@ main {
     font-size: 0.85rem;
     text-transform: uppercase;
     letter-spacing: 0.08em;
-    color: #888;
+    color: #ffcc00;
+    font-weight: bold;
     margin-bottom: 0.5rem;
 }
 
@@ -150,11 +155,20 @@ main {
     font-size: 2rem;
     line-height: 1.3;
     margin-bottom: 1rem;
+    color: #ffffff;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
 }
 
 .blog-meta {
     font-size: 0.9rem;
-    color: #777;
+    color: #ffffff;
+    opacity: 0.85;
+}
+
+.blog-author,
+.blog-meta time,
+.blog-readtime {
+    color: #ffffff;
 }
 
 .blog-section {
@@ -205,6 +219,10 @@ footer {
 
 /* Responsif */
 @media (max-width: 600px) {
+    .blog-header {
+        padding: 1.5rem 1rem;
+    }
+
     .blog-header h1 {
         font-size: 1.5rem;
     }
